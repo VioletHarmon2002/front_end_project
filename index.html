@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Save a Frenchie</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="sidebarToggle">☰</button>
+
+<nav id="sidebar">
+    <ul id="menuList"></ul>
+</nav>
+
+<div id="mainContent">
+
+ <!--WELCOME-->
+    <section id="profile" class="centered">
+        <h2>Welcome, Frenchie Saver!</h2>
+        <p>The Frenchie loves to eat flowers, but is very allergic!</p>
+        <p>Save Frenchie from allergy!</p>
+        <input type="text" id="playerName" placeholder="Savior's name..." />
+        <br><br>
+        <button id="saveProfileBtn">Save</button>
+    </section>
+
+    <!-- GAME -->
+    <section id="game" class="hidden">
+        <h3 id="greeting" class="hidden"></h3>
+        <button id="start">Start Game</button>
+        <div id="scoreboard">
+            <span>Saved: <span id="caughtCount">0</span></span>
+            <span>Missed: <span id="eatenCount">0</span></span>
+            <span>Time Left: <span id="timeLeft">20</span>s</span>
+        </div>
+
+        <section id="grid">
+            <div class="game">
+                <img class="hide" src="grass1.png" alt="grass">
+                <img class="frenchie" src="eatsflower.png" alt="frenchie">
+            </div>
+            <div class="game">
+                <img class="hide" src="grass1.png" alt="grass">
+                <img class="frenchie" src="eatsflower.png" alt="frenchie">
+            </div>
+            <div class="game">
+                <img class="hide" src="grass1.png" alt="grass">
+                <img class="frenchie" src="eatsflower.png" alt="frenchie">
+            </div>
+            <div class="game">
+                <img class="hide" src="grass1.png" alt="grass">
+                <img class="frenchie" src="eatsflower.png" alt="frenchie">
+            </div>
+            <div class="game">
+                <img class="hide" src="grass1.png" alt="grass">
+                <img class="frenchie" src="eatsflower.png" alt="frenchie">
+            </div>
+            <div class="game">
+                <img class="hide" src="grass1.png" alt="grass">
+                <img class="frenchie" src="eatsflower.png" alt="frenchie">
+            </div>
+        </section>
+
+        <p id="endResult"></p>
+    </section>
+
+    <!-- SCORE-->
+    <section id="high-score" class="hidden">
+        <h2>High Scores</h2>
+        <ul id="highScoreList"></ul>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
